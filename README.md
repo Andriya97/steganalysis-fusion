@@ -31,3 +31,7 @@ For individual phases, run scripts `01_prepare_covers.py` through `10_make_figur
 `results/T1_main_benchmark.csv` contains the principal test metrics; `T2_estimator_accuracy.csv` contains estimator error. Additional result tables and figures are generated from executed runs. The test split is not used to fit detectors. The fusion learner receives out-of-fold SVM scores with GroupKFold groups defined by cover ID.
 
 The external-embedding experiment uses the third-party Stegano package and is run as part of the pipeline. Its spatial LSB embedder tests implementation mismatch within the same broad embedding family. Check `docs/ASSUMPTIONS.md` for the dependency license, verified environment details, and known gates. Never treat the illustrative scope in this README as measured results.
+
+## Text message demo
+
+The app's **Hide / reveal message** tab can embed UTF-8 text into a grayscale PNG using the project's framed sequential-LSB demo format. Download the PNG, select **Reveal a message**, and upload that file to recover it. This is compatible only with images made by this tool; the detector's older random-bit benchmark samples do not contain recoverable text. The demo is educational and does not provide encryption or secure steganography.
