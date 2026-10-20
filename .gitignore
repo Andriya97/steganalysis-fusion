@@ -1,0 +1,13 @@
+.venv/
+.runtime/
+work/
+data/raw_covers/
+data/covers/
+data/clean_jpeg/
+data/stego_lsb/
+data/stego_dct/
+data/external/
+__pycache__/
+*.pyc
+
+results/robustness_cache/

@@ -1,0 +1,12 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "steganalysis-fusion"
+version = "0.1.0"
+requires-python = ">=3.10"
+description = "CPU-only comparative image steganalysis with reliability-aware fusion"
+
+[tool.setuptools.packages.find]
+where = ["src"]

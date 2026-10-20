@@ -1,0 +1,22 @@
+{
+  "spatial": {
+    "best_params": {
+      "svc__C": 100,
+      "svc__gamma": 0.001
+    },
+    "cv_auc": 0.9455208333333334,
+    "validation_auc": 0.9424296875000002,
+    "validation_auc_payload_40": 0.9867,
+    "training_seconds": 18.743427899999915
+  },
+  "dct": {
+    "best_params": {
+      "svc__C": 100,
+      "svc__gamma": 0.001
+    },
+    "cv_auc": 0.9971215277777778,
+    "validation_auc": 0.9959171875,
+    "validation_auc_payload_40": 0.99960625,
+    "training_seconds": 10.939464699999917
+  }
+}

@@ -1,0 +1,27 @@
+detector,domain,mean_seconds_per_image,training_seconds
+RS,dct,0.02255172450000686,
+RS,spatial,0.02250743019999249,
+SPA,dct,0.042094203350008186,
+SPA,spatial,0.043557438850003065,
+SVM features,dct,0.016151806699995584,
+SVM features,spatial,0.024505283499994625,
+SVM inference,dct,7.713879999982963e-05,
+SVM inference,spatial,0.00023146475000020012,
+Fusion logistic,dct,4.788500000358909e-07,
+Fusion logistic,spatial,4.601000000548082e-07,
+Fusion gradient boost,dct,1.2593999999808142e-06,
+Fusion gradient boost,spatial,2.1856000003026566e-06,
+Rule fusion total,dct,0.08087487335001046,
+Fusion logreg total,dct,0.0808753522000105,
+Fusion gboost total,dct,0.08087613275001045,
+Rule fusion total,spatial,0.0908016172999904,
+Fusion logreg total,spatial,0.09080207739999045,
+Fusion gboost total,spatial,0.0908038028999907,
+SVM fit,spatial,,18.743427899999915
+SVM fit,dct,,10.939464699999917
+Fusion spatial_logreg,spatial,,0.039098500000363856
+Fusion spatial_gboost,spatial,,4.613782000000356
+Fusion dct_logreg,dct,,0.032554499998695974
+Fusion dct_gboost,dct,,4.402753699999266
+Nested SVM OOF,spatial,,156.55061320000004
+Nested SVM OOF,dct,,123.3706559000002

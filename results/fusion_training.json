@@ -1,0 +1,40 @@
+{
+  "validation_selection": {
+    "spatial_logreg": {
+      "validation_auc": 0.9994078125,
+      "best_params": {
+        "C": 1.0
+      }
+    },
+    "spatial_gboost": {
+      "validation_auc": 0.9995390624999999,
+      "best_params": {
+        "learning_rate": 0.1,
+        "n_estimators": 100
+      }
+    },
+    "dct_logreg": {
+      "validation_auc": 0.9962734375,
+      "best_params": {
+        "C": 0.1
+      }
+    },
+    "dct_gboost": {
+      "validation_auc": 0.9951390625,
+      "best_params": {
+        "learning_rate": 0.1,
+        "n_estimators": 100
+      }
+    }
+  },
+  "training_seconds": {
+    "spatial_logreg": 0.039098500000363856,
+    "spatial_gboost": 4.613782000000356,
+    "dct_logreg": 0.032554499998695974,
+    "dct_gboost": 4.402753699999266
+  },
+  "nested_svm_oof_seconds": {
+    "spatial": 156.55061320000004,
+    "dct": 123.3706559000002
+  }
+}
